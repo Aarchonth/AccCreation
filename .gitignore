@@ -1,0 +1,8 @@
+# Build-Verzeichnisse
+bin/
+obj/
+
+# Visual Studio Dateien
+.vs/
+*.user
+*.suo

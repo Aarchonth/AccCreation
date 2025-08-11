@@ -17,5 +17,25 @@ namespace AccCreation
 
             userManagment.Register(name, password);
         }
+        public static void HandlingLogIn(UserManagment userManagment)
+        {
+            Console.WriteLine("Name:");
+            string name = Console.ReadLine();
+            Console.WriteLine("Password:");
+            string password = Console.ReadLine();
+
+            Account account = userManagment.LogIn(name, password);
+            if (account != null)
+            {
+                Console.WriteLine("Login hat funktioniert");
+                HandlingMenu();
+            }
+            else { Console.WriteLine("Account doesnt exist"); }
+        }
+        public static void HandlingMenu()
+        {
+            Console.WriteLine("Option 1");
+            Console.WriteLine("Option 2");
+        }
     }
 }
